@@ -5,5 +5,4 @@ Welcome to the expo2 wiki!
 * Active Admin without Devise (custom authentication)
 * Connect to multiple databases including 2 databases in MYSQL and 1 database(Student database) in MS SQL
 * Linux + Apache 2.2.15 + Phusion passenger 5.1.11
-* 2 rails applications in the same server. One is under sub directory
 * Materializecss 1.0.0
